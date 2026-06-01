@@ -1,0 +1,36 @@
+Customer Churn EDA Summary
+==========================
+Total customers: 5,000
+Overall churn rate: 22.38%
+
+Churn rate by contract type:
+contract_type
+Month-to-month   34.40%
+One year          8.72%
+Two year          6.21%
+
+Churn rate by payment method:
+payment_method
+Electronic check   26.66%
+Mailed check       23.14%
+Bank transfer      19.52%
+Credit card        18.54%
+
+Churn rate by number of service calls:
+num_service_calls
+0    11.84%
+1    20.96%
+2    29.56%
+3    46.03%
+4    55.47%
+5    69.23%
+6    66.67%
+7   100.00%
+
+Churn rate by satisfaction score:
+satisfaction_score
+1   88.57%
+2   52.06%
+3   29.09%
+4   15.40%
+5    5.08%

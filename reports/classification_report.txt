@@ -1,0 +1,11 @@
+Best model by F1-score: Random Forest
+Saved production-style model: Random Forest
+
+              precision    recall  f1-score   support
+
+    Retained       0.91      0.80      0.85       970
+     Churned       0.51      0.73      0.60       280
+
+    accuracy                           0.78      1250
+   macro avg       0.71      0.76      0.73      1250
+weighted avg       0.82      0.78      0.79      1250
